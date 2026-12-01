@@ -1,0 +1,9 @@
+MENAMBAHKAN SLIDE ACTIVITIES
+1. Buka index.html di VS Code.
+2. Cari <div class="activity-track"> pada section Activities.
+3. Duplikat satu blok <article class="activity-feature activity-slide"> ... </article>.
+4. Tempel setelah blok slide terakhir, tetap di dalam activity-track.
+5. Ganti gambar, alt, judul (h3), organisasi, tahun, dan paragraf.
+6. Simpan gambar baru di folder images/ (foto persegi atau 4:3 paling pas).
+7. Simpan file dan refresh browser. Titik navigasi dan jumlah slide dihitung otomatis.
+Carousel berganti setiap 8 detik. Berhenti saat kursor di atasnya, dan bisa dijeda dengan tombol jeda.

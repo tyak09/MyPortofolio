@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Septya Dwi Rahmawati – Portfolio</title>
+  <meta name="description" content="Portofolio Septya Dwi Rahmawati, Web Developer dan Front-End Developer.">
+  <meta name="theme-color" content="#F3F4F8">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%234F3FF0'/%3E%3Ctext x='16' y='23' font-size='20' font-weight='700' text-anchor='middle' fill='white' font-family='Arial'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#about">Lewati ke konten</a>
+
+  <header class="site-header">
+    <div class="container bar">
+      <a href="#home" class="logo">Septya<span>.</span></a>
+      <button class="menu-btn" aria-label="Buka menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+      <nav id="nav" class="nav" aria-label="Navigasi utama">
+        <a href="#home">Home</a>
+        <a href="#about">Profile</a>
+        <a href="#project">Project</a>
+        <a href="#experience">Experience</a>
+        <a href="#activities">Activity</a>
+        <a href="#certification">Achievements</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hello">Halo, saya</p>
+          <h1><span>Septya Dwi</span> <span>Rahmawati</span></h1>
+          <p class="role">Information Systems Graduate</p>
+          <p class="bio">Lulusan S1 Sistem Informasi yang memiliki ketertarikan pada pengembangan solusi digital, transformasi proses bisnis, tata kelola teknologi informasi, dan analisis data. Memiliki pengalaman dalam pengembangan website dan aplikasi serta proyek akademik di bidang Machine Learning dan Riset Operasi. Antusias dalam memanfaatkan teknologi dan pendekatan analitis untuk menciptakan solusi yang efektif dan bermanfaat.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="cv/CV-Septya-Dwi-Rahmawati.pdf" download="CV-Septya-Dwi-Rahmawati.pdf">
+              Download CV
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="#contact">Hubungi saya</a>
+          </div>
+        </div>
+        <figure class="portrait">
+          <div class="arch">
+            <img src="images/pas_foto-removebg-preview.png" width="473" height="527" alt="Foto Septya Dwi Rahmawati">
+          </div>
+          <figcaption class="badge">
+            <strong>S1 Sistem Informasi</strong>
+            <span>Universitas Trunojoyo Madura</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- TENTANG -->
+    <section id="about" class="section">
+      <div class="container split">
+        <div class="section-head sticky">
+          <h2>Siapa saya?</h2>
+          <p class="lead">Lulusan S1 Sistem Informasi Universitas Trunojoyo Madura yang memiliki ketertarikan pada pengembangan perangkat lunak, transformasi digital, tata kelola teknologi informasi, dan analisis data.</p>
+        </div>
+
+        <div class="about-body">
+          <p>Memiliki pengalaman dalam pengembangan website dan aplikasi, analisis tata kelola TI, serta proyek akademik di bidang Machine Learning dan Riset Operasi. Saya tertarik memanfaatkan teknologi dan pendekatan analitis untuk mengembangkan solusi yang efektif dan sesuai dengan kebutuhan pengguna maupun organisasi.</p>
+
+          <h3 class="subhead">Skills &amp; Technologies</h3>
+          <dl class="skills">
+            <div class="skill-row">
+              <dt>Information Systems & Digital Transformation</dt>
+              <dd><ul class="tags"><li>IT Governance</li><li>Cobit 2019</li><li>Digital Transformation</li><li>Business Process Understanding</li></ul></dd>
+            </div>
+            <div class="skill-row">
+              <dt>Programming & Web Development</dt>
+              <dd><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Tailwind CSS</li><li>Bootstrap</li><li>PHP</li><li>Laravel</li><li>Vue.js</li><li>MySQL</li><li>Git</li><li>REST API</li></ul></dd>
+            </div>
+            <div class="skill-row">
+              <dt>Data Science & Machine Learning</dt>
+              <dd><ul class="tags"><li>Python</li><li>Data Processing</li><li>Data Analysis</li></ul></dd>
+            </div>
+            <div class="skill-row">
+              <dt>Office & Productivity Tools</dt>
+              <dd><ul class="tags"><li>Microsoft Word</li><li>Microsoft Excel</li><li>Microsoft PowerPoint</li></ul></dd>
+            </div>
+            <div class="skill-row">
+              <dt>Design & Creative Tools</dt>
+              <dd><ul class="tags"><li>Canva</li><li>Capcut</li><li>TikTok</li><li>Figma</li><li>Instagram</li></ul></dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- LATEST PROJECT -->
+    <section id="project" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Latest Project</h2>
+          <p class="lead">Beberapa karya terbaru yang saya kerjakan, dikelompokkan berdasarkan bidangnya.</p>
+        </div>
+
+        <div class="project-tabs" role="tablist" aria-label="Kategori project">
+          <button class="project-tab" type="button" role="tab" id="tab-web" aria-controls="panel-web" aria-selected="true">Web &amp; Application Development<span class="project-count">4</span></button>
+          <button class="project-tab" type="button" role="tab" id="tab-governance" aria-controls="panel-governance" aria-selected="false" tabindex="-1">Digital Transformation &amp; IT Governance<span class="project-count">1</span></button>
+          <button class="project-tab" type="button" role="tab" id="tab-data" aria-controls="panel-data" aria-selected="false" tabindex="-1">Data Science &amp; Machine Learning<span class="project-count">1</span></button>
+          <button class="project-tab" type="button" role="tab" id="tab-business" aria-controls="panel-business" aria-selected="false" tabindex="-1">Business &amp; Operations Analysis<span class="project-count">1</span></button>
+        </div>
+
+        <div class="projects project-panel" role="tabpanel" id="panel-web" aria-labelledby="tab-web" tabindex="0">
+            <article class="project project-feature">
+              <div class="project-media"><img src="images/batiknesia.jpg" width="800" height="533" alt="Tampilan website Batiknesia di layar monitor" loading="lazy"></div>
+              <div class="project-body">
+                <h3>Website Batiknesia</h3>
+                <p>Batiknesia merupakan proyek pengembangan website landing page yang dirancang untuk memperkenalkan dan mempromosikan produk batik melalui tampilan website yang modern, menarik, dan responsif. Website ini menampilkan informasi produk, koleksi batik, serta elemen promosi untuk memberikan pengalaman navigasi yang mudah dan nyaman bagi pengunjung.</p>
+                <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+                <!-- <a class="link" href="#">Lihat project <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a> -->
+              </div>
+            </article>
+
+            <article class="project">
+              <div class="project-media"><img src="images/kasirapp.jpg" width="800" height="533" alt="Tampilan aplikasi kasir KasirAPP" loading="lazy"></div>
+              <div class="project-body">
+                <h3>KasirAPP</h3>
+                <p>KasirApp merupakan proyek pengembangan aplikasi kasir sederhana berbasis web menggunakan React JS dengan studi kasus pengelolaan transaksi penjualan. Aplikasi ini dikembangkan dengan mengintegrasikan REST API untuk berinteraksi dengan backend dalam mengelola data produk, kategori, dan keranjang belanja.</p>
+                <ul class="tags"><li>React</li></ul>
+                <!-- <a class="link" href="#">Lihat project <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a> -->
+              </div>
+            </article>
+
+            <article class="project">
+              <div class="project-media"><img src="images/news.png" width="800" height="450" alt="Tampilan News Website di ponsel, tablet, dan desktop" loading="lazy"></div>
+              <div class="project-body">
+                <h3>News Website</h3>
+                <p>News Website merupakan proyek pengembangan website portal berita berbasis web yang dilengkapi dengan dua hak akses pengguna, yaitu Admin dan User. Website ini dibangun menggunakan Laravel sebagai framework backend, Filament sebagai admin panel, serta database MySQL untuk pengelolaan data. Admin memiliki akses untuk melakukan operasi CRUD (Create, Read, Update, Delete) pada data Authors, Banners, News Categories, News, dan Users.</p>
+                <ul class="tags"><li>Laravel</li></ul>
+                <!-- <a class="link" href="#">Lihat project <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a> -->
+              </div>
+            </article>
+
+            <article class="project">
+              <div class="project-media"><img src="images/apps.png" width="800" height="1000" style="object-position:50% 42%" alt="Tampilan halaman login aplikasi APPS" loading="lazy"></div>
+              <div class="project-body">
+                <h3>APPS (Aplikasi Pendaftaran Pengembangan Sistem Informasi)</h3>
+                <p>Merupakan proyek pembaruan antarmuka aplikasi web internal Diskominfo Provinsi Jawa Timur yang digunakan OPD untuk mengajukan permohonan pengembangan sistem informasi. Aplikasi ini dibangun menggunakan Vue.js 2 sebagai framework frontend dan Tailwind CSS untuk styling yang responsif.</p>
+                <ul class="tags"><li>Vue.js</li><li>Tailwind CSS</li></ul>
+                <!-- <a class="link" href="#">Lihat project <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a> -->
+              </div>
+            </article>
+
+        </div>
+
+        <!--
+          CARA MENAMBAHKAN PROJECT:
+          Duplikat satu blok <article class="project">...</article>, lalu tempel di dalam panel kategori yang sesuai.
+          Untuk kategori yang masih kosong, hapus <div class="project-empty"> dan isi dengan artikel project.
+          Jangan lupa ubah angka jumlah pada tombol kategori (class "project-count").
+        -->
+        <div class="projects project-panel" role="tabpanel" id="panel-governance" aria-labelledby="tab-governance" tabindex="0" hidden>
+            <article class="project">
+              <div class="project-media cobit-media"><img src="images/cobit-2019-cover.png" width="1102" height="1427" alt="Sampul COBIT 2019 Governance Guide" loading="lazy"></div>
+              <div class="project-body">
+                <h3>IT Governance KAI Logistik</h3>
+                <p>Melakukan analisis tata kelola teknologi informasi pada KAI Logistik Surabaya menggunakan framework COBIT 2019. Kegiatan ini berfokus pada pemahaman dan evaluasi tata kelola TI untuk melihat kesesuaian pengelolaan teknologi informasi dengan kebutuhan dan tujuan organisasi.</p>
+                <ul class="tags"><li>Cobit 2019</li></ul>
+                <!-- <a class="link" href="#">Lihat project <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a> -->
+              </div>
+            </article>
+        </div>
+
+        <div class="projects project-panel" role="tabpanel" id="panel-data" aria-labelledby="tab-data" tabindex="0" hidden>
+            <article class="project">
+              <div class="project-media"><img src="images/rg.jpg" width="800" height="533" alt="Tampilan aplikasi analisis sentimen Ruangguru di laptop" loading="lazy"></div>
+              <div class="project-body">
+                <h3>Ruangguru Sentiment Analysis</h3>
+                <p>Merupakan proyek penelitian dan pengembangan aplikasi analisis sentimen terhadap ulasan pengguna aplikasi Ruangguru yang diperoleh dari Google Play Store. Proyek ini bertujuan untuk mengklasifikasikan ulasan pengguna ke dalam tiga kategori sentimen, yaitu positif, negatif, dan netral.</p>
+                <ul class="tags"><li>Streamlit</li><li>Python</li></ul>
+                <!-- <a class="link" href="#">Lihat project <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a> -->
+              </div>
+            </article>
+
+        </div>
+
+        <div class="projects project-panel" role="tabpanel" id="panel-business" aria-labelledby="tab-business" tabindex="0" hidden>
+            <article class="project">
+              <div class="project-media"><img src="images/crochet-business-operations.png" width="1536" height="1024" alt="Ilustrasi ruang kerja usaha rajut untuk penelitian optimasi produksi" loading="lazy"></div>
+              <div class="project-body">
+                <h3>Optimasi Keuntungan Produksi – UMKM Toko Rajut Shanandabiz</h3>
+                <p>Melakukan penelitian untuk mengoptimalkan keuntungan produksi bulanan pada UMKM Toko Rajut Shanandabiz menggunakan metode Program Linier dengan pendekatan Dualitas. Penelitian ini bertujuan membantu menentukan alokasi produksi yang optimal berdasarkan keterbatasan sumber daya yang tersedia.</p>
+              
+              </div>
+            </article>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <div class="container split">
+        <div class="section-head sticky">
+          <h2>Experience</h2>
+          <p class="lead">Perjalanan kerja dan belajar saya.</p>
+        </div>
+
+        <ol class="timeline">
+          <li class="t-item">
+            <p class="t-period">Juni 2026 – Agustus 2026</p>
+            <h3>Survey &amp; Data Collection Volunteer</h3>
+            <p class="t-org">Badan Pusat Statistik Kabupaten Sidoarjo</p>
+            <p>Berpartisipasi sebagai Mitra Badan Pusat Statistik (BPS) dalam kegiatan Sensus Ekonomi 2026. Bertanggung jawab melakukan pendataan dan wawancara kepada pelaku usaha, mengumpulkan serta memverifikasi informasi terkait kegiatan usaha, dan memastikan data yang diperoleh sesuai dengan kondisi di lapangan. Pengalaman ini mengembangkan kemampuan komunikasi, ketelitian, pengolahan informasi, dan tanggung jawab dalam menyelesaikan tugas.</p>
+          </li>
+
+          <li class="t-item">
+            <p class="t-period">Maret 2026 – April 2026</p>
+            <h3>Host Live</h3>
+            <p class="t-org">Trenz Furniture</p>
+            <p>Bertanggung jawab mempromosikan dan memperkenalkan berbagai produk furniture melalui siaran langsung. Menyampaikan informasi mengenai fitur, spesifikasi, dan keunggulan produk kepada calon pelanggan, serta berinteraksi secara aktif dengan audiens melalui sesi tanya jawab untuk meningkatkan engagement dan menarik minat pembelian.</p>
+          </li>
+
+          <li class="t-item">
+            <p class="t-period">Maret 2025 – Juli 2025</p>
+            <h3>Front-End Developer</h3>
+            <p class="t-org">Dinas Komunikasi dan Informatika Provinsi Jawa Timur</p>
+            <p>Terlibat dalam pengembangan dan penyempurnaan aplikasi Sistem Informasi (Apps) Provinsi Jawa Timur. Berkontribusi dalam pengembangan fitur, penyesuaian antarmuka pengguna (UI), serta melakukan pengujian aplikasi untuk memastikan fungsionalitas sistem berjalan sesuai kebutuhan pengguna.</p>
+          </li>
+
+          <li class="t-item">
+            <p class="t-period">Februari 2025</p>
+            <h3>IT &amp; Digital Education Intern</h3>
+            <p class="t-org">Balai Pelatihan Sumber Daya Manusia Komunikasi dan Digital</p>
+            <p>Berperan dalam penyusunan materi pembelajaran TIK serta pendampingan edukasi teknologi dan literasi digital bagi peserta didik TK–SD. Turut mendukung pelaksanaan pelatihan Komdigi dan Digitalent melalui persiapan materi, koordinasi, dan pendampingan peserta. Selain itu, menerapkan kemampuan dasar Front-End Development untuk mendukung kebutuhan digital dan media pembelajaran.</p>
+          </li>
+
+          <li class="t-item">
+            <p class="t-period">Januari 2025</p>
+            <h3>Web Developer</h3>
+            <p class="t-org">Dinas Komunikasi dan Informatika (DISKOMINFO) Kabupaten Sidoarjo</p>
+            <p>Mengembangkan website 112 Call Center Sidoarjo sebagai media informasi layanan dan pelaporan kejadian darurat bagi masyarakat. Membangun fitur informasi layanan, kategori keadaan darurat, prosedur pelaporan, serta kontak penting. Turut mengembangkan fitur pelaporan online yang memungkinkan pengguna mengirimkan detail kejadian, lokasi, dan bukti pendukung berupa foto atau video. Menerapkan desain responsif dan user-friendly untuk meningkatkan kemudahan akses melalui berbagai perangkat.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ACTIVITIES -->
+    <section id="activities" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Activities</h2>
+          <p class="lead">Pengalaman, kegiatan, dan momen pembelajaran yang membentuk perjalanan saya.</p>
+        </div>
+
+        <div class="activity-carousel" role="group" aria-roledescription="carousel" aria-label="Carousel aktivitas">
+          <div class="activity-track" aria-live="off">
+            <!--
+              CARA MENAMBAHKAN ACTIVITY:
+              Duplikat satu blok <article class="activity-feature activity-slide">...</article>
+              di bawah ini, masih di dalam .activity-track.
+              Ganti gambar (simpan file di folder images/), judul, tahun, deskripsi.
+              Jangan mengubah class activity-feature activity-slide.
+            -->
+            <article class="activity-feature activity-slide" aria-roledescription="slide">
+              <div class="activity-visual">
+                <img src="images/diskominfo.jpeg" alt="Foto kegiatan magang di Diskominfo Provinsi Jawa Timur" loading="lazy">
+              </div>
+              <div class="activity-copy">
+                <h3>Front-End Developer</h3>
+                <div class="activity-meta"><span class="activity-type">Dinas Komunikasi dan Informatika Provinsi Jawa Timur</span><span class="activity-year">2025</span></div>
+                <p>Menjalani program magang di Dinas Komunikasi dan Informatika Provinsi Jawa Timur, saya terlibat dalam pengembangan proyek website dan aplikasi. Kegiatan ini memberikan pengalaman langsung dalam proses pengembangan sistem, mulai dari perancangan antarmuka hingga implementasi fitur sesuai kebutuhan proyek.</p>
+              </div>
+            </article>
+            
+            <article class="activity-feature activity-slide" aria-roledescription="slide">
+              <div class="activity-visual">
+                <img src="images/KAI.jpeg" alt="Foto tim di depan Kantor Wilayah Timur KAI Logistik" loading="lazy">
+              </div>
+              <div class="activity-copy">
+                <h3>IT Governance</h3>
+                <div class="activity-meta"><span class="activity-type">KAI Logistik</span><span class="activity-year">2024</span></div>
+                <p>Melakukan kajian IT Governance di KAI Logistik Surabaya menggunakan framework COBIT 2019 untuk mengevaluasi tata kelola teknologi informasi, menganalisis kesesuaian proses TI, serta mengidentifikasi peluang perbaikan guna meningkatkan efektivitas pengelolaan teknologi informasi perusahaan.</p>
+              </div>
+            </article>
+
+            <article class="activity-feature activity-slide" aria-roledescription="slide">
+              <div class="activity-visual">
+                <img src="images/SE.jpeg" alt="Foto bersama peserta pelatihan petugas Sensus Ekonomi 2026 Kabupaten Sidoarjo" loading="lazy">
+              </div>
+              <div class="activity-copy">
+                <h3>Data Collection</h3>
+                <div class="activity-meta"><span class="activity-type">Badan Pusat Statistik Sidoarjo</span><span class="activity-year">2026</span></div>
+                <p>Sebagai Mitra Statistik Badan Pusat Statistik (BPS) dalam pelaksanaan Sensus Ekonomi 2026. Bertugas melakukan pendataan dan wawancara pelaku usaha, mengumpulkan serta memverifikasi informasi terkait kegiatan ekonomi secara akurat sesuai prosedur pendataan.</p>
+              </div>
+            </article>
+
+            <article class="activity-feature activity-slide" aria-roledescription="slide">
+              <div class="activity-visual">
+                <img src="images/asisten.jpeg" alt="Foto kegiatan pelatihan Website Development" loading="lazy">
+              </div>
+              <div class="activity-copy">
+                <h3>Teaching Assistant – Website Development Training</h3>
+                <div class="activity-meta"><span class="activity-type">Balai Pelatihan Sumber Daya Manusia Komunikasi dan Digital</span><span class="activity-year">2025</span></div>
+                <p>Mendampingi peserta dalam pelatihan Pengembangan Website dengan membantu memahami materi, membimbing praktik pembuatan website, serta memberikan arahan terkait penggunaan tools dan penyelesaian kendala teknis selama pelatihan.</p>
+              </div>
+            </article>
+
+            <article class="activity-feature activity-slide" aria-roledescription="slide">
+              <div class="activity-visual">
+                <img src="images/DEA.jpeg" alt="Foto bersama peserta Digital Entrepreneurship Academy" loading="lazy">
+              </div>
+              <div class="activity-copy">
+                <h3>Teaching Assistant – Digital Entrepreneurship Academy (DEA)</h3>
+                <div class="activity-meta"><span class="activity-type">Balai Pelatihan Sumber Daya Manusia Komunikasi dan Digital</span><span class="activity-year">2025</span></div>
+                <p>Mendampingi peserta selama pelatihan Digital Entrepreneurship Academy (DEA) dengan membantu memahami materi, membimbing pelaksanaan praktik, serta memberikan arahan terkait pemanfaatan teknologi digital untuk mendukung pengembangan keterampilan dan peluang usaha.</p>
+              </div>
+            </article>
+
+            <article class="activity-feature activity-slide" aria-roledescription="slide">
+              <div class="activity-visual">
+                <img src="images/KKN.jpeg" alt="Foto kegiatan Kuliah Kerja Nyata" loading="lazy">
+              </div>
+              <div class="activity-copy">
+                <h3>Kuliah Kerja Nyata</h3>
+                <div class="activity-meta"><span class="activity-type">Universitas Trunojoyo Madura</span><span class="activity-year">2026</span></div>
+                <p>Melaksanakan kegiatan Kuliah Kerja Nyata (KKN) melalui program pengabdian masyarakat dengan berpartisipasi dalam kegiatan sosial, membantu pelaksanaan program kerja desa, serta berkolaborasi dengan masyarakat dalam mengembangkan potensi dan meningkatkan pemberdayaan lingkungan desa.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="activity-controls">
+            <div class="activity-dots" aria-label="Pilih aktivitas"></div>
+            <div class="activity-navigation">
+              <span class="activity-pagination" aria-hidden="true"></span>
+              <button class="activity-toggle" type="button" aria-label="Jeda geser otomatis" aria-pressed="false">
+                <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg>
+                <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg>
+              </button>
+              <button class="activity-arrow" type="button" aria-label="Aktivitas sebelumnya"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+              <button class="activity-arrow" type="button" aria-label="Aktivitas berikutnya"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATION -->
+    <section id="certification" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Achievements &amp; Certifications</h2>
+          <p class="lead">Klik gambar untuk memperbesar.</p>
+        </div>
+
+        <div class="certs">
+          <article class="cert">
+            <button class="zoom" data-src="images/cyber.png" aria-label="Perbesar sertifikat Introduction to Cyber Security and Career Awareness"><img src="images/cyber.png" width="800" height="571" alt="Sertifikat Introduction to Cyber Security and Career Awareness" loading="lazy"></button>
+            <div class="cert-body">
+              <h3>Introduction to Cyber Security and Career Awareness Micro Skill Digital Talent Scholarship 2026</h3>
+              <p class="org"><span>Komdigi</span><span>2026</span></p>
+            </div>
+          </article>
+          <article class="cert">
+            <button class="zoom" data-src="images/azure.png" aria-label="Perbesar sertifikat Menerapkan rekayasa prompt dengan Azure OpenAI Service"><img src="images/azure.png" width="800" height="563" alt="Sertifikat Menerapkan rekayasa prompt dengan Azure OpenAI Service" loading="lazy"></button>
+            <div class="cert-body">
+              <h3>Menerapkan rekayasa prompt dengan Azure OpenAI Service Micro Skill Digital Talent Scholarship 2026</h3>
+              <p class="org"><span>Komdigi</span><span>2026</span></p>
+            </div>
+          </article>
+          <article class="cert">
+            <button class="zoom" data-src="images/AI.png" aria-label="Perbesar sertifikat Dasar-dasar Keamanan AI"><img src="images/AI.png" width="800" height="566" alt="Sertifikat Dasar-dasar Keamanan AI" loading="lazy"></button>
+            <div class="cert-body">
+              <h3>Dasar-dasar Keamanan AI Micro Skill Digital Talent Scholarship 2025</h3>
+              <p class="org"><span>Komdigi</span><span>2025</span></p>
+            </div>
+          </article>
+          <article class="cert">
+            <button class="zoom" data-src="images/cisco.png" aria-label="Perbesar sertifikat Cisco Networking Academy IT Essentials"><img src="images/cisco.png" width="800" height="561" alt="Sertifikat Cisco Networking Academy IT Essentials" loading="lazy"></button>
+            <div class="cert-body">
+              <h3>Cisco Networking Academy – IT Essentials</h3>
+              <p class="org"><span>Cisco</span><span>2022</span></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer ">
+    <div class="container footer-wrap">
+      <div class="footer-cta">
+        <h2>Have a project in mind?</h2>
+        <p>Let's create something meaningful together. Feel free to reach out, I'm always open to discussing new projects and opportunities.</p>
+        <a class="btn btn-light" href="mailto:septyadwir09@gmail.com">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="m22 6-10 7L2 6"/></svg>
+          septyadwir09@gmail.com
+        </a>
+      </div>
+
+      <ul class="social" aria-label="Media sosial">
+        <li><a href="https://wa.me/6287862814809" target="_blank" rel="noopener noreferrer">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8z"/></svg>
+          WhatsApp</a></li>
+        <li><a href="https://www.linkedin.com/in/septya-dwi-rahmawati/" target="_blank" rel="noopener noreferrer">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2zM4 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg>
+          LinkedIn</a></li>
+        <li><a href="https://www.instagram.com/septyadwi_/" target="_blank" rel="noopener noreferrer">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.4A4 4 0 1 1 12.6 8 4 4 0 0 1 16 11.4zM17.5 6.5h.01"/></svg>
+          Instagram</a></li>
+      </ul>
+
+      <div class="footer-bottom">
+        <p>Septya Dwi Rahmawati, Front-End Developer di East Java, Indonesia.</p>
+        <p>&copy; <span id="year"></span> All rights reserved.</p>
+        <a href="#home" class="back-top">Kembali ke atas
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="lb" aria-label="Sertifikat diperbesar"><img alt="Sertifikat diperbesar"></dialog>
+  <script src="script.js"></script>
+</body>
+</html>
